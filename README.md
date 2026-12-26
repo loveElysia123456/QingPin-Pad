@@ -21,3 +21,22 @@
 请下载同版本的 APK 和 `QingPin-Pad-0.1.12-source.zip`，按源码包中的 `docs/SOURCE.md` 提取模型并构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
 
 程序及词库处理脚本采用 GNU GPL v3，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
+
+## 历史版本
+
+以下为 ARM64 历史测试版，按版本号从新到旧排列。日常试用建议下载 [v0.1.12](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.12)。
+
+| 版本 | 主要变化 | 安装包 | 配套源码 |
+| --- | --- | --- | --- |
+| [v0.1.11](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.11) | 手写候选保留 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.11/QingPin-Pad-0.1.11-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.11/QingPin-Pad-0.1.11-source.zip) |
+| [v0.1.10](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.10) | 手写候选稳定性 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.10/QingPin-Pad-0.1.10-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.10/QingPin-Pad-0.1.10-source.zip) |
+| [v0.1.9](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.9) | 统一手写改选 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.9/QingPin-Pad-0.1.9-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.9/QingPin-Pad-0.1.9-source.zip) |
+| [v0.1.8](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.8) | 手写候选改选 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.8/QingPin-Pad-0.1.8-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.8/QingPin-Pad-0.1.8-source.zip) |
+| [v0.1.7](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.7) | 实时听写与手写清屏 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.7/QingPin-Pad-0.1.7-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.7/QingPin-Pad-0.1.7-source.zip) |
+| [v0.1.6](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.6) | 语音、手写和拼音回车 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.6/QingPin-Pad-0.1.6-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.6/QingPin-Pad-0.1.6-source.zip) |
+| [v0.1.5](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.5) | 笔画九宫格 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.5/QingPin-Pad-0.1.5-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.5/QingPin-Pad-0.1.5-source.zip) |
+| [v0.1.4](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.4) | 手写与笔画 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.4/QingPin-Pad-0.1.4-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.4/QingPin-Pad-0.1.4-source.zip) |
+| [v0.1.3](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.3) | 上滑选字与输入方式 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.3/QingPin-Pad-0.1.3-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.3/QingPin-Pad-0.1.3-source.zip) |
+| [v0.1.2](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.2) | 退格键下移 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.2/QingPin-Pad-0.1.2-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.2/QingPin-Pad-0.1.2-source.zip) |
+| [v0.1.1](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.1) | 横屏键位 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.1/QingPin-Pad-0.1.1-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.1/QingPin-Pad-0.1.1-source.zip) |
+| [v0.1.0](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.0) | 分体键盘 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.0/QingPin-Pad-0.1.0-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.0/QingPin-Pad-0.1.0-source.zip) |
