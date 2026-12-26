@@ -2,11 +2,13 @@
 
 轻拼 Pad 是一款为 Android 平板设计的中文输入法。横屏时可以把键盘分到两边，双手握着平板也能用拇指打字。支持全键拼音、九键、双拼、笔画、手写和本地普通话听写。
 
-**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.14/QingPin-Pad-0.1.14-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.14/QingPin-Pad-0.1.14-source.zip) · [v0.1.14 预发布说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.14)
+**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.15/QingPin-Pad-0.1.15-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.15/QingPin-Pad-0.1.15-source.zip) · [v0.1.15 预发布说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.15)
 
 ## 安装与使用
 
 需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。当前为独立测试版，尚未在实体平板上验证。
+
+26 键输入 `nihao` 时，拼音行显示 `ni'hao`。空格输入「你好」，回车或点字母候选原样输入 `nihao`。英文模式支持离线补全和下一词联想，可在「日常输入」中关闭。
 
 九键输入 `64426`，可以先选 `ni` 再选 `hao`，也可以先点「你」，再从剩下的 `426` 选「好」。手动选音后，按一次退格撤销选音并保留数字，再按一次才删除数字。点按或拖动拼音行可以修改中间的拼音。
 
@@ -22,16 +24,17 @@
 
 ## 构建与许可
 
-请下载同版本的 APK 和 `QingPin-Pad-0.1.14-source.zip`，按源码包中的 `docs/SOURCE.md` 提取模型，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
+请下载同版本的 APK 和 `QingPin-Pad-0.1.15-source.zip`，按源码包中的 `docs/SOURCE.md` 提取模型，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
 
 程序及词库处理脚本采用 GNU GPL v3，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
 
 ## 历史版本
 
-以下为 ARM64 历史测试版，按版本号从新到旧排列。日常试用建议下载 [v0.1.14](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.14)。
+以下为 ARM64 历史测试版，按版本号从新到旧排列。日常试用建议下载 [v0.1.15](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.15)。
 
 | 版本 | 主要变化 | 安装包 | 配套源码 |
 | --- | --- | --- | --- |
+| [v0.1.14](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.14) | 九键音节分隔与退格撤销选音 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.14/QingPin-Pad-0.1.14-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.14/QingPin-Pad-0.1.14-source.zip) |
 | [v0.1.13](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.13) | 九键逐段选音、拼音编辑与手写布局优化 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.13/QingPin-Pad-0.1.13-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.13/QingPin-Pad-0.1.13-source.zip) |
 | [v0.1.12](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.12) | 手写改选与联想分两排显示 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.12/QingPin-Pad-0.1.12-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.12/QingPin-Pad-0.1.12-source.zip) |
 | [v0.1.11](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.11) | 手写候选保留 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.11/QingPin-Pad-0.1.11-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.11/QingPin-Pad-0.1.11-source.zip) |
