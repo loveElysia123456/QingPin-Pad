@@ -32,7 +32,7 @@ v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫
 
 请下载同版本的 APK 和 `QingPin-Pad-0.1.19-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
 
-程序及词库处理脚本采用 GNU GPL v3，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
+程序及词库处理脚本采用 [GNU GPL v3.0](LICENSE)，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
 
 ## 历史版本
 
