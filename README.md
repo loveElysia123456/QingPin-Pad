@@ -4,7 +4,7 @@
 
 **联合开发者**　GitHub [@ChenXi2903](https://github.com/ChenXi2903) · B 站 晨曦_ChenXi
 
-**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.4/QingPin-Pad-1.2.4-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.4/QingPin-Pad-1.2.4-source.zip) · [v1.2.4 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.4)
+**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.5/QingPin-Pad-1.2.5-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.5/QingPin-Pad-1.2.5-source.zip) · [v1.2.5 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.5)
 
 ## 安装与使用
 
@@ -12,7 +12,9 @@
 
 **工具箱**　从顶栏打开剪贴板、快捷短语和文字编辑工具。剪贴板历史默认开启，保存在本机，可在设置中关闭或清空。
 
-**离线快捷翻译**　选中文字或粘贴短句，点工具箱中的「快捷翻译」，每次最多 240 个字符。可切换中英方向，预览后复制、上屏或替换选区。首页和键盘面板可选 OPUS-MT（推荐）、PLaMo 3 Translate 或 Qwen3。模型按需分段下载，也可从指定测试 APK 导入，无需安装测试版。翻译在本机完成，不上传原文。
+**离线快捷翻译**　打开工具箱中的「快捷翻译」后仍能打字。默认对照模式在同一行左右显示原文和译文，点「上屏」才写入。实时模式保留一行原文，在输入框里持续更新译文，点「完成」固定。键盘会记住模式偏好，中英方向可自动判断或手动选择。
+
+已安装的模型可继续使用。首页和键盘面板可选 OPUS-MT（推荐）、PLaMo 3 Translate 或 Qwen3。模型按需分段下载，也可从指定测试 APK 导入，无需安装测试版。翻译在本机完成，不上传原文。
 
 **收起联想**　点联想栏或展开列表右侧的圆圈 × 即可恢复工具栏。延迟返回的联想不会盖住功能键。继续输入或切换输入框，联想自动恢复。
 
@@ -26,7 +28,7 @@ v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫
 
 **从 v0.1.15 升级时，内置听写模型不会自动保留。** 长按空格进入模型页，可从 Gitee 或 GitHub 下载，也可导入 [v0.1.15 安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.15/QingPin-Pad-0.1.15-arm64.apk)。切换下载源时可以复用已校验的完整分段。已有有效模型无需重新下载。
 
-需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。S5 已覆盖安装 v1.2.4，测试程序调用正式版服务，三种模型均通过固定短句的中英双向测试。尚未在第三方聊天界面测试。
+需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。S5 已覆盖升级到 v1.2.5。使用 OPUS 在独立测试框验证了两种模式、回删、切换与防重复写入，未在第三方聊天中实发。
 
 26 键输入 `nihao` 时，拼音行显示 `ni'hao`。空格输入「你好」，回车或点字母候选原样输入 `nihao`。英文模式支持离线补全和下一词联想，可在「日常输入」中关闭。
 
@@ -46,16 +48,17 @@ v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫
 
 感谢 ChenXi2903 提供翻译引擎依赖。源码包包含 Java 源码和两份预编译翻译 JNI 库，未附这两份库的 C/C++ 工程。Built with PLaMo。PLaMo 3 Translate 适用 PLaMo Community License。
 
-请下载同版本的 APK 和 `QingPin-Pad-1.2.4-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
+请下载同版本的 APK 和 `QingPin-Pad-1.2.5-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
 
 程序及词库处理脚本采用 [GNU GPL v3.0](LICENSE)，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
 
 ## 历史版本
 
-以下为 ARM64 历史版本，按版本号从新到旧排列。当前正式版为 [v1.2.4](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.4)。
+以下为 ARM64 历史版本，按版本号从新到旧排列。当前正式版为 [v1.2.5](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.5)。
 
 | 版本 | 主要变化 | 安装包 | 配套源码 |
 | --- | --- | --- | --- |
+| [v1.2.4](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.4) | 工具箱新增离线中英翻译 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.4/QingPin-Pad-1.2.4-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.4/QingPin-Pad-1.2.4-source.zip) |
 | [v1.2.3](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.3) | 悬浮键盘收起、原位恢复与快速停靠 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.3/QingPin-Pad-1.2.3-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.3/QingPin-Pad-1.2.3-source.zip) |
 | [v1.2.2](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.2) | 工具箱、剪贴板、快捷短语、文字编辑和悬浮键盘 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.2/QingPin-Pad-1.2.2-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.2/QingPin-Pad-1.2.2-source.zip) |
 | [v1.2.1](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.1) | 一键收起本轮联想 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.1/QingPin-Pad-1.2.1-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.1/QingPin-Pad-1.2.1-source.zip) |
