@@ -4,9 +4,15 @@
 
 **联合开发者**　GitHub [@ChenXi2903](https://github.com/ChenXi2903) · B 站 晨曦_ChenXi
 
-**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.19/QingPin-Pad-0.1.19-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.19/QingPin-Pad-0.1.19-source.zip) · [v0.1.19 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.19)
+**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.1/QingPin-Pad-1.2.1-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.1/QingPin-Pad-1.2.1-source.zip) · [v1.2.1 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.1)
 
 ## 安装与使用
+
+**收起联想**　点联想栏或展开列表右侧的圆圈 × 即可恢复工具栏。延迟返回的联想不会盖住功能键。继续输入或切换输入框，联想自动恢复。
+
+**九键分词**　上下滑动左栏选音。输入 `94`，点「分词」再输入 `26`，可选「西安」。输入 `43556` 可选 `hello`。
+
+**本机词库**　「日常输入」中的中文联想默认开启，本机用户词库默认关闭。开启词库后常选词会靠前，选错后 1.5 秒内直接退格，经核对后会降低该次选择的优先级。
 
 在「日常输入」中可开启「回车键发送消息」，默认关闭。在支持的输入框中，点纸飞机发送，长按约 420 毫秒松手换行。有待选内容时会先处理候选。首页试打区只做本地演示。
 
@@ -14,7 +20,7 @@ v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫
 
 **从 v0.1.15 升级时，内置听写模型不会自动保留。** 长按空格进入模型页，可从 Gitee 或 GitHub 下载，也可导入 [v0.1.15 安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.15/QingPin-Pad-0.1.15-arm64.apk)。切换下载源时可以复用已校验的完整分段。已有有效模型无需重新下载。
 
-需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。S5 已验证从 v0.1.18 覆盖升级，默认输入法保留。v0.1.19 修复了 QQ 9.3.95 多行聊天框点按回车只换行的问题，用户已确认可以发送。其他 QQ 版本、TIM 和微信未实测发送。
+需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。v1.2.0 和 v1.2.1 已通过模拟测试与成品检查，尚未在真机安装验证。
 
 26 键输入 `nihao` 时，拼音行显示 `ni'hao`。空格输入「你好」，回车或点字母候选原样输入 `nihao`。英文模式支持离线补全和下一词联想，可在「日常输入」中关闭。
 
@@ -32,16 +38,18 @@ v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫
 
 ## 构建与许可
 
-请下载同版本的 APK 和 `QingPin-Pad-0.1.19-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
+请下载同版本的 APK 和 `QingPin-Pad-1.2.1-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
 
 程序及词库处理脚本采用 [GNU GPL v3.0](LICENSE)，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
 
 ## 历史版本
 
-以下为 ARM64 历史版本，按版本号从新到旧排列。当前正式版为 [v0.1.19](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.19)。
+以下为 ARM64 历史版本，按版本号从新到旧排列。当前正式版为 [v1.2.1](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.1)。
 
 | 版本 | 主要变化 | 安装包 | 配套源码 |
 | --- | --- | --- | --- |
+| [v1.2.0](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.0) | 九键分词、英文输入、数字与符号页、本机词库 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.0/QingPin-Pad-1.2.0-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.0/QingPin-Pad-1.2.0-source.zip) |
+| [v0.1.19](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.19) | 修复 QQ 9.3.95 聊天框回车发送 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.19/QingPin-Pad-0.1.19-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.19/QingPin-Pad-0.1.19-source.zip) |
 | [v0.1.18](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.18) | 回车键可选发送消息，长按换行 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.18/QingPin-Pad-0.1.18-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.18/QingPin-Pad-0.1.18-source.zip) |
 | [v0.1.17](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.17) | 全屏手写降高、双源续传与莫奈取色 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.17/QingPin-Pad-0.1.17-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.17/QingPin-Pad-0.1.17-source.zip) |
 | [v0.1.16](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.16) | 键盘尺寸调节和语音模型按需下载（Gitee 兼容修订版） | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.16/QingPin-Pad-0.1.16-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.16/QingPin-Pad-0.1.16-source.zip) |
