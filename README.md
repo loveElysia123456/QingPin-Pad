@@ -2,6 +2,8 @@
 
 轻拼 Pad 是一款为 Android 平板设计的中文输入法。横屏时可以把键盘分到两边，双手握着平板也能用拇指打字。支持全键拼音、九键、双拼、笔画、手写和本地普通话听写。
 
+**联合开发者**　GitHub [@ChenXi2903](https://github.com/ChenXi2903) · B 站 晨曦_ChenXi
+
 **[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.19/QingPin-Pad-0.1.19-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.19/QingPin-Pad-0.1.19-source.zip) · [v0.1.19 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v0.1.19)
 
 ## 安装与使用
