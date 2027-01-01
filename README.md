@@ -1,12 +1,18 @@
 # 轻拼 Pad
 
+[![正式版 v1.2.8](https://img.shields.io/badge/release-v1.2.8-16794b)](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.8) · **当前正式版 v1.2.8**
+
 轻拼 Pad 是一款为 Android 平板设计的中文输入法。横屏时可以把键盘分到两边，双手握着平板也能用拇指打字。支持全键拼音、九键、双拼、笔画、手写和本地普通话听写。
 
 **联合开发者**　GitHub [@ChenXi2903](https://github.com/ChenXi2903) · B 站 晨曦_ChenXi
 
-**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.6/QingPin-Pad-1.2.6-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.6/QingPin-Pad-1.2.6-source.zip) · [v1.2.6 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.6)
+**[下载安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.8/QingPin-Pad-1.2.8-arm64.apk)** · [下载源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.8/QingPin-Pad-1.2.8-source.zip) · [v1.2.8 正式版说明](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.8)
 
 ## 安装与使用
+
+**回车发送（v1.2.8）**　在「日常输入」开启「回车键发送消息」后，可在四格工具箱选「自动识别」「请求发送」「模拟回车」或「只换行」。短按纸飞机请求发送，长按换行。微信等聊天框的识别范围已扩大，微信仅做模拟验证。普通多行框可能误判，具体效果取决于应用设置。
+
+**键盘布局与翻译听写（v1.2.7 起）**　分裂 26 键右侧第三排依次为逗号、句号、N、M、退格。「平板布局」可隐藏九键与 26 键快切，间距可选紧凑、标准、宽松、加宽。翻译栏向上扩展，点麦克风选择系统语音或本地听写，长按空格直接使用本地听写。
 
 **切换布局与悬浮键盘**　点左上角键盘图标切换布局，也可在九键与 26 键之间快切。悬浮键盘收起后可拖动小按钮，点按原位恢复，也支持快速停靠。
 
@@ -24,13 +30,11 @@
 
 **本机词库**　「日常输入」中的中文联想默认开启，本机用户词库默认关闭。开启词库后常选词会靠前，选错后 1.5 秒内直接退格，经核对后会降低该次选择的优先级。
 
-在「日常输入」中可开启「回车键发送消息」，默认关闭。在支持的输入框中，点纸飞机发送，长按约 420 毫秒松手换行。有待选内容时会先处理候选。首页试打区只做本地演示。
-
 v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫奈取色。首次打开首页会申请麦克风权限，拒绝仍可打字。
 
 **从 v0.1.15 升级时，内置听写模型不会自动保留。** 长按空格进入模型页，可从 Gitee 或 GitHub 下载，也可导入 [v0.1.15 安装包](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.15/QingPin-Pad-0.1.15-arm64.apk)。切换下载源时可以复用已校验的完整分段。已有有效模型无需重新下载。
 
-需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。v1.2.6 已通过模拟测试与成品检查，本版未在 S5 安装验证。
+需要 Android 9 及以上、64 位 ARM（arm64-v8a）设备。安装后打开轻拼 Pad，按首页提示启用并切换输入法。
 
 26 键输入 `nihao` 时，拼音行显示 `ni'hao`。空格输入「你好」，回车或点字母候选原样输入 `nihao`。英文模式支持离线补全和下一词联想，可在「日常输入」中关闭。
 
@@ -50,16 +54,21 @@ v0.1.17 降低了全屏手写的默认高度，可在「平板布局」开启莫
 
 感谢 ChenXi2903 提供翻译引擎依赖。源码包包含 Java 源码和两份预编译翻译 JNI 库，未附这两份库的 C/C++ 工程。Built with PLaMo。PLaMo 3 Translate 适用 PLaMo Community License。
 
-请下载同版本的 APK 和 `QingPin-Pad-1.2.6-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
+请下载同版本的 APK 和 `QingPin-Pad-1.2.8-source.zip`，按源码包中的 `docs/SOURCE.md` 准备构建资源，设置 `BUILD_TOOLS` 和 `ANDROID_JAR` 环境变量后构建。GitHub 自动生成的 Source code 仅包含本页和预览图。
 
 程序及词库处理脚本采用 [GNU GPL v3.0](LICENSE)，第三方资源保留各自许可和署名，详见源码包中的 `assets/NOTICE.txt`。
 
 ## 历史版本
 
-以下为 ARM64 历史版本，按版本号从新到旧排列。当前正式版为 [v1.2.6](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.6)。
+新版 SHA-256 校验值见 v1.2.7 和 v1.2.8 的发行说明。
+
+以下为 ARM64 历史版本，按版本号从新到旧排列。当前正式版为 [v1.2.8](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.8)。
 
 | 版本 | 主要变化 | 安装包 | 配套源码 |
 | --- | --- | --- | --- |
+| [v1.2.8](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.8) | 聊天框识别与四种回车方式 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.8/QingPin-Pad-1.2.8-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.8/QingPin-Pad-1.2.8-source.zip) |
+| [v1.2.7](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.7) | 分裂键位、四档间距与翻译听写 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.7/QingPin-Pad-1.2.7-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.7/QingPin-Pad-1.2.7-source.zip) |
+| [v1.2.6](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.6) | 修复 OPUS-MT 问候语乱码与方向识别 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.6/QingPin-Pad-1.2.6-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.6/QingPin-Pad-1.2.6-source.zip) |
 | [v1.2.5](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.5) | 对照与实时翻译模式 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.5/QingPin-Pad-1.2.5-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.5/QingPin-Pad-1.2.5-source.zip) |
 | [v1.2.4](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.4) | 工具箱新增离线中英翻译 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.4/QingPin-Pad-1.2.4-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.4/QingPin-Pad-1.2.4-source.zip) |
 | [v1.2.3](https://github.com/loveElysia123456/QingPin-Pad/releases/tag/v1.2.3) | 悬浮键盘收起、原位恢复与快速停靠 | [APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.3/QingPin-Pad-1.2.3-arm64.apk) | [ZIP](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v1.2.3/QingPin-Pad-1.2.3-source.zip) |
